@@ -1,0 +1,18 @@
+{
+  "id": "org.bandkit.helper",
+  "name": "BandKit 助手",
+  "icon": "icon.png",
+  "version": "4.3.0",
+  "description": "手环卡包的卡面替换助手：选 .bpack 资源包导入手环，也能一键卸载手环上的资源包。",
+  "author": "XiaTou",
+  "website": "",
+  "entry": "bandkit_astrobox.wasm",
+  "wasi_version": 3,
+  "api_level": 4,
+  "permissions": [
+    "device",
+    "canopusconnect.send",
+    "canopusconnect.listen"
+  ],
+  "additional_files": []
+}
