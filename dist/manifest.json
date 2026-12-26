@@ -5,7 +5,7 @@
   "version": "4.3.0",
   "description": "手环卡包的卡面替换助手：选 .bpack 资源包导入手环，也能一键卸载手环上的资源包。",
   "author": "XiaTou",
-  "website": "",
+  "website": "https://github.com/xiatou-starrail/bandkit-helper",
   "entry": "bandkit_astrobox.wasm",
   "wasi_version": 3,
   "api_level": 4,
